@@ -40,14 +40,7 @@ body {
     padding: 5px;
 }
 
-#peso::-webkit-inner-spin-button,
-#altura::-webkit-inner-spin-button {
-    -webkit-appearance: text-field;
-    margin: 0;
-}
-
 #peso, #altura {
-    -moz-appearance: textfield;
 
     background-color: rgb(190, 198, 221);
     border-color: transparent;
