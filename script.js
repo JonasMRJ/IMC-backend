@@ -1,8 +1,11 @@
 function calcular_imc() {
-    let peso = document.getElementById("peso").value;
-    let altura = document.getElementById("altura").value;
+    let peso = document.getElementById("peso");
+    let altura = document.getElementById("altura");
 
-    let imc = (peso / altura**2).toFixed("1")
+    let real_peso = parseFloat(peso.value.replace(",", "."))
+    let real_altura = parseFloat(altura.value.replace(",", "."))
+
+    let imc = (real_peso / real_altura**2).toFixed("1")
 
     let resultado = document.getElementById("resultado")
     
