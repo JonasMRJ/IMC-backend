@@ -4,32 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora de IMC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
 </head>
 <body>
-    
-    <div id="titulo">
+
+    <div id="caixa">
+
         <h1 id="titulo">Calculadora de IMC</h1>
-    </div>
     
-    <div id="inputs">
         <input id="peso" type="number" placeholder="Insira seu peso (kg)">
     
-          <br> <br>
+        <br> <br>
     
         <input id="altura" type="number" placeholder="Insira sua altura (m)">
-  
-    </div>
     
-    <br> <br>
+        <br> <br>
 
-    <div id="botao">
         <button id="calcular" onclick="calcular_imc()">Calcular IMC</button>
+
+        <p id="resultado"></p>
+    
+        <p>Em caso de duvidas, verifique a tabela do IMC:
+            <br>
+            <a href="https://www.calculoimc.com.br/tabela-de-imc/">https://www.calculoimc.com.br/tabela-de-imc/</a>
+        </p>
+
     </div>
 
-    <p id="resultado"></p>
-
-    
 </body>
 </html>
