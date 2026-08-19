@@ -8,19 +8,28 @@
     <script src="script.js"></script>
 </head>
 <body>
-    <h1 id="titulo">Calculadora de IMC</h1>
     
-    <input id="peso" type="number" placeholder="Insira seu peso (kg)">
+    <div id="titulo">
+        <h1 id="titulo">Calculadora de IMC</h1>
+    </div>
     
-    <br> <br>
+    <div id="inputs">
+        <input id="peso" type="number" placeholder="Insira seu peso (kg)">
     
-    <input id="altura" type="number" placeholder="Insira sua altura (m)">
+          <br> <br>
+    
+        <input id="altura" type="number" placeholder="Insira sua altura (m)">
+  
+    </div>
     
     <br> <br>
 
-    <button id="calcular" onclick="calcular_imc()">Calcular IMC</button>
+    <div id="botao">
+        <button id="calcular" onclick="calcular_imc()">Calcular IMC</button>
+    </div>
 
     <p id="resultado"></p>
 
+    
 </body>
 </html>
