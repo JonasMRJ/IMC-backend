@@ -4,38 +4,83 @@ body {
     background-attachment: fixed;
     background-position: center center;
     background-size: cover;
-    
-}
 
-#titulo {
-    color: rgb(100, 100, 255);
-    background-color: rgb(160, 158, 255);
-    text-align: center;
-    
-}
+    min-height: 100vh;
+    margin: 0;
 
-#inputs { 
-background-color: rgb(68, 158, 255);
-    text-align: center;
-    border-radius: 10px;
-    font-size: x-large;
-}
-
-#botao {
-    background-color: rgb(109, 124, 250);
-    color: aquamarine;
-    padding: 10px;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 #caixa {
-    background-color: blue;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    background-image: url(https://files.passeidireto.com/6b4e6488-3cd4-4522-93a3-61854f55dfc9/bg1.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    background-size: cover;
+
+    border-style: solid;
+    border-radius: 20px;
+    border-color: transparent;
+    padding: 30px;
+}
+
+#titulo {
+    font-family: "Roboto", sans-serif; 
+
+    background-color: rgb(190, 198, 221);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#peso::-webkit-inner-spin-button,
+#altura::-webkit-inner-spin-button {
+    -webkit-appearance: text-field;
     margin: 0;
-    gap: 20px;
-    text-align: center;
-    margin-top: 150px;
-    padding: 150px;
+}
+
+#peso, #altura {
+    -moz-appearance: textfield;
+
+    background-color: rgb(190, 198, 221);
+    border-color: transparent;
+    border-radius: 10px;
+    padding: 5px;
+
+    font-size: 20px;
+}
+
+#calcular {
+    font-family: "Roboto", sans-serif;
+    font-size: 25px;
+
+    cursor: pointer;
+
+    background-color: rgb(190, 198, 221);
+    border-color: transparent;
+    border-radius: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#resultado {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+
+    padding: 7px;
+
+    background-color: rgb(190, 198, 221);
+    border-radius: 7px;
+}
+
+#caixa a, #caixa p {
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
 }
