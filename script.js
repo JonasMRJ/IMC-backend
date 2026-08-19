@@ -7,7 +7,7 @@ function calcular_imc() {
     let resultado = document.getElementById("resultado")
     
     if (imc >= 40) {
-        resultado.textContent = `Seu IMC é de ${imc} e voce esta classficado como obeso de classe 3`
+        resultado.textContent = `Seu IMC é de ${imc} e voce esta classficado como obeso de classe 3 (morbido)`
     } else if (imc >= 35 && imc < 40) {
         resultado.textContent = `Seu IMC é de ${imc} e voce esta classificado como obeso de classe 2`
     } else if (imc >= 30 && imc < 35) {
