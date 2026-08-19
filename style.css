@@ -1,4 +1,41 @@
-.body {
-    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL_se1YU2pEl5KPg9ijRE-fY-5NL2JDegsJOAYVoR0kA&s') no-repeat center center 
+body {
+    background-image: url(https://brancocasa.vtexassets.com/arquivos/ids/160151/Papel-de-parede-degrade-azul-148.jpg?v=638150278695170000);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    background-size: cover;
+    
+}
 
+#titulo {
+    color: rgb(100, 100, 255);
+    background-color: rgb(160, 158, 255);
+    text-align: center;
+    
+}
+
+#inputs { 
+background-color: rgb(68, 158, 255);
+    text-align: center;
+    border-radius: 10px;
+    font-size: x-large;
+}
+
+#botao {
+    background-color: rgb(109, 124, 250);
+    color: aquamarine;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+#caixa {
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    gap: 20px;
+    text-align: center;
+    margin-top: 150px;
+    padding: 150px;
 }
