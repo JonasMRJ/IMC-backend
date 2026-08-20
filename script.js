@@ -16,7 +16,7 @@ function calcular_imc() {
     } else if (imc >= 30 && imc < 35) {
         resultado.textContent = `Seu IMC é de ${imc} e voce esta classificado como obeso de classe 1`
     } else if (imc >= 25 && imc < 30) {
-        resultado.textContent = `Seu IMC é de ${imc} e voce esta classificado como acima do pesso`
+        resultado.textContent = `Seu IMC é de ${imc} e voce esta classificado como acima do peso`
     } else if (imc >= 18.5 && imc < 25) {
         resultado.textContent = `Seu IMC é de ${imc} e voce esta classificado como peso ideal`
     } else if (imc < 18.5) {
